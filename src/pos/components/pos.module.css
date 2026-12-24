@@ -1,0 +1,114 @@
+/* Satış ekranı: dokunmatik için büyük, belirgin hedefler */
+
+.key {
+  height: 64px;
+  border-radius: var(--mantine-radius-md);
+  background: var(--mantine-color-white);
+  border: 1px solid var(--mantine-color-gray-3);
+  font-size: 24px;
+  font-weight: 600;
+  text-align: center;
+  user-select: none;
+  transition: background 80ms;
+}
+
+.key:active {
+  background: var(--mantine-color-kahve-1);
+}
+
+.key[data-variant='action'] {
+  background: var(--mantine-color-gray-1);
+  color: var(--mantine-color-kahve-8);
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 92px;
+  padding: 12px;
+  border-radius: var(--mantine-radius-md);
+  background: var(--mantine-color-white);
+  border: 1px solid var(--mantine-color-gray-3);
+  text-align: left;
+  user-select: none;
+  transition: transform 60ms, box-shadow 60ms;
+}
+
+.tile:active {
+  transform: scale(0.97);
+  background: var(--mantine-color-kahve-0);
+}
+
+.tile[data-popular] {
+  background: var(--mantine-color-kahve-0);
+  border-color: var(--mantine-color-kahve-3);
+}
+
+.tileName {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.tilePrice {
+  font-size: 15px;
+  color: var(--mantine-color-kahve-8);
+  font-weight: 700;
+}
+
+.option {
+  min-height: 64px;
+  padding: 10px 14px;
+  border-radius: var(--mantine-radius-md);
+  border: 2px solid var(--mantine-color-gray-3);
+  background: var(--mantine-color-white);
+  text-align: left;
+  user-select: none;
+}
+
+.option[data-selected] {
+  border-color: var(--mantine-color-kahve-7);
+  background: var(--mantine-color-kahve-0);
+}
+
+.staff {
+  height: 110px;
+  border-radius: var(--mantine-radius-lg);
+  background: var(--mantine-color-white);
+  border: 1px solid var(--mantine-color-gray-3);
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+  user-select: none;
+}
+
+.staff:active {
+  background: var(--mantine-color-kahve-0);
+}
+
+.pinDots {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+}
+
+.pinDot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid var(--mantine-color-kahve-7);
+}
+
+.pinDot[data-filled] {
+  background: var(--mantine-color-kahve-7);
+}
+
+.display {
+  padding: 12px 16px;
+  border-radius: var(--mantine-radius-md);
+  background: var(--mantine-color-gray-0);
+  border: 1px solid var(--mantine-color-gray-3);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
